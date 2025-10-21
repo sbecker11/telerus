@@ -1,0 +1,113 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║        🚀 TELERUS CUSTOMER ANALYTICS - GET STARTED 🚀         ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+Welcome! Your full-stack web application is ready.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  STEP 1: CREATE .ENV FILE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Create a file named ".env" in the root directory with:
+
+PORT=5000
+NODE_ENV=development
+NUM_CUSTOMERS=1000
+NUM_ORDERS=10000
+MIN_ORDER_TOTAL=1.00
+MAX_ORDER_TOTAL=999.00
+START_DATE=2024-01-01
+END_DATE=2024-12-31
+
+Or simply run: ./setup.sh (it will create this for you!)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  STEP 2: INSTALL DEPENDENCIES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Run these commands:
+
+  npm install
+  cd client && npm install && cd ..
+
+Or simply run: ./setup.sh (it will install everything for you!)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  STEP 3: START THE APPLICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  npm run dev
+
+This starts both the backend server and React frontend.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  STEP 4: OPEN YOUR BROWSER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Navigate to:  http://localhost:3000
+
+You should see:
+  ✓ Beautiful header with Telerus branding
+  ✓ Date range picker (Start Date & End Date)
+  ✓ Search button
+  ✓ Customer results after clicking Search
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  QUICK AUTOMATED SETUP
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Run these two commands:
+
+  ./setup.sh
+  npm run dev
+
+That's it! Everything will be configured automatically.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  WHAT YOU GET
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ 1,000 synthetic customers with realistic data
+✓ 10,000 orders spread across the year
+✓ Beautiful React UI with Tailwind CSS
+✓ Node.js/Express API backend
+✓ Date range filtering
+✓ Top 10 customer rankings
+✓ Medal badges for top 3 (🥇🥈🥉)
+✓ Fully responsive design
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DOCUMENTATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📖 README.md          - Complete documentation
+📖 QUICKSTART.md      - 3-step quick start
+📖 ARCHITECTURE.md    - System architecture
+📖 PROJECT_SUMMARY.md - Feature overview
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  TROUBLESHOOTING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Problem: "Cannot find module..."
+Solution: Run "npm install" in root AND in client/ folder
+
+Problem: "Port already in use"
+Solution: Change PORT in .env file or kill the process
+
+Problem: "CORS error"
+Solution: Ensure proxy is set in client/package.json
+
+Problem: ".env file not found"
+Solution: Create .env file manually or run ./setup.sh
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Ready to start? Run:  ./setup.sh && npm run dev
+
+Happy coding! 🎉
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
